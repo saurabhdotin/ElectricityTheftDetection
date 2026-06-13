@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+streamlit
+plotly
+xgboost
+lightgbm
+python-dateutil
